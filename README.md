@@ -74,3 +74,15 @@ I'm starting from the basics, focusing on understanding concepts rather than jus
 This repository will grow with every problem I solve and every concept I learn.
 
 **The journey starts here. Let's get better every day!** 💻🔥
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Krishsakaria26/leetcode/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Krishsakaria26/leetcode/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
